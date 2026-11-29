@@ -1,0 +1,4 @@
+timestamp,inverter_id,alarm_code,severity,description,data_source
+2026-11-25 12:00:00,INV-02,DC_CURRENT_LOW,MEDIUM,Illustrative low DC current alarm,SIMULATED DEMO
+2026-11-26 12:00:00,INV-03,TEMP_WARNING,LOW,Illustrative temperature warning,SIMULATED DEMO
+2026-11-23 09:00:00,INV-01,GRID_EVENT,LOW,Illustrative grid event,SIMULATED DEMO

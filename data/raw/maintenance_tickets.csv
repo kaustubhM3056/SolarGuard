@@ -1,0 +1,3 @@
+timestamp,ticket_id,inverter_id,status,description,data_source
+2026-11-25 12:00:00,MT-1002,INV-02,OPEN,Inspect inverter DC input,SIMULATED DEMO
+2026-11-26 12:00:00,MT-1003,INV-03,CLOSED,Check cooling fan and temperature,SIMULATED DEMO

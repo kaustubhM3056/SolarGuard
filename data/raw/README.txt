@@ -1,0 +1,1 @@
+The included inverter, weather, alarms, cleaning and maintenance CSVs are simulated demo records for academic demonstration. Replace them with actual authorized plant records before making operational claims. Open-Meteo API data is saved separately as open_meteo_weather.csv and is gridded forecast context, not a site sensor reading.
